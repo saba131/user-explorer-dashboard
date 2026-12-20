@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>User Explorer</h1>
+        <button id="themeButton">Dark Mode</button>
+    </header>
+
+    <button id="loadButton">Load Users</button>
+
+    <p id="status">Click Load Users to begin.</p>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search users by name..."
+    >
+
+    <section id="statistics">
+        <div class="stat">
+            Total users: <span id="total">0</span>
+        </div>
+
+        <div class="stat">
+            Visible users: <span id="visible">0</span>
+        </div>
+    </section>
+
+    <div id="userList"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

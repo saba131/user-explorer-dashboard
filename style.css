@@ -1,0 +1,90 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #222;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: royalblue;
+    color: white;
+    cursor: pointer;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#statistics {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat {
+    flex: 1;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+#userList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.user-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1 1 280px;
+    overflow-wrap: anywhere;
+}
+
+.user-card h2 {
+    margin-top: 0;
+}
+
+.remove {
+    background-color: crimson;
+}
+
+.hidden {
+    display: none;
+}
+
+body.dark {
+    background-color: #172033;
+    color: white;
+}
+
+.dark .user-card,
+.dark .stat {
+    background-color: #293548;
+}
+
+#status {
+    font-weight: bold;
+}
